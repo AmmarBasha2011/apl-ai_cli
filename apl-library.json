@@ -1,0 +1,20 @@
+{
+  "name": "ai_cli",
+  "package": "py-ai-cli",
+  "version": "1.0.0",
+  "title": "مكتبة ai_cli للغة APL",
+  "description": "مكتبة ai_cli للغة APL. كلمات عربية للغة APL تلف حزمة ai_cli.",
+  "entry": "ai_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-ai-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ai_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ai_cli"
+}
