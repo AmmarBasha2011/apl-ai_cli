@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة ai_cli للغة APL
 
 مكتبة ai_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ai_cli`.
